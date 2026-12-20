@@ -17,7 +17,7 @@ function fabinocie(num:number):number
     let pre=0;
     let current=1;
 // create a for loop initialize i value equal to 1, condition is i lessthan equal to number and incremen tit by i++
-    for(let i=2;i<=num;i++ )
+    for(let i=2; i<=num; i++ )
     {
 // create variable called next and value as previous + current
         const next=pre+current
