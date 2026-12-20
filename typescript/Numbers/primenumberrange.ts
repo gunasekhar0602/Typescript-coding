@@ -1,45 +1,37 @@
-// Prime number
+// Prime Number Range
 
-// create a function with name isprimenumber and mention parameter with number datatype 
-// and it should return a boolean
-function isprimenumber(num:number):boolean
+// create a function with name isprime and mention paramter with number datatype and return type as boolean
+function isprime(num:number):boolean
 {
-// write a if condition if number is lessthan OR equal to 1 it is not a prime
+// write a if condition if number is lessthan OR equal to 1, return false (it is not a prime)
     if(num<=1)
     {
         return false
     }
-
-// write a if condition if number is equal to 2 it is prime
+// write a if condition if number is equal to 2, return true (it is prime)
     if(num===2)
     {
         return true
     }
-
 // create a const variable called square and capture the square of the number
     const square=Math.sqrt(num)
-
-// Write a for loop with intializer i as 2
-// loop should run until the condition should satisfy, until i less than square of number
-// i value should increment by 1 until i less than square of number
-    for(let i=2; i<=square;i++)
+// Write a for loop with intializer i value equal to 2, condition i lessthan equal to square, increment it by i++
+    for(let i=2; i<=square; i++)
     {
-// if num is divided by i equal to zero, then it is not a prime
+// if num is divided by i equal to zero, return false (it is not a prime)
         if(num%i===0)
         {
             return false
-        }   
+        }
     }
-// if num is divided by i is not equal to zero, then it is prime
+// if num is divided by i is not equal to zero, return true (it is a prime)
     return true
 }
 
-// create function with name primenumberrange with arguments as start and end with number datatype
+// create function with name primenumberrange with parameters as start and end with number as datatype
 function primenumberrange(start:number,end:number)
 {
-// Write a for loop with intializer i as start
-// loop should run until the condition should satisfy, until start less than or equal to end
-// start value should increment by 1 until i less than or equal to end
+// Write a for loop with intializer i value equal to start and condition i lessthan equal to end and increment by i++
     for(let i=start;i<=end;i++)
     {
 // write a if condition and mention the isprimenumber function
@@ -52,5 +44,5 @@ function primenumberrange(start:number,end:number)
     }
 }
 
-// call the function 
+// call the function by passing the arguments number datatype
 primenumberrange(1,77)
