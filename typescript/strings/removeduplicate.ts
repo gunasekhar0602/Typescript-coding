@@ -1,30 +1,27 @@
-// create a function called removeduplicates with string as parameter and return type as string
-function removeduplicates(str:string):string
+function removeduplicate(str:string):string
 {
-// create a variable called result
-    let result='';
-// create a for loop initialize i equal to 0, condition i lessthan length of the string and increament by i++
-    for(let i=0; i<str.length;i++)
-    {
-        const ch=str[i]
-        let alreadyseen=false;
+    let result=''
 
-        for(let j=0; i<=str.length; j++)
+    for(let i=0; i<str.length; i++)
+    {
+        const char=str[i]
+        let isseen=false
+
+        for(let j=0; j<str.length; j++)
         {
-            if(result[j]===ch)
+            if(result[j]===char)
             {
-                alreadyseen=true
-                break
+                isseen=true;
+                break;
             }
         }
 
-        if(!alreadyseen)
+        if(!isseen)
         {
-            result+=ch
+            result+=char
         }
-        
     }
+
     return result
 }
-
-console.log(removeduplicates("Apple"))
+console.log(removeduplicate('Apple'))
