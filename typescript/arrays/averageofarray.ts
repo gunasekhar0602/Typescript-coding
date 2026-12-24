@@ -19,6 +19,6 @@ for(const num of arra)
 return sum/arra.length
 }
 
-// calling the function with array datatype as parameter
+// create a array and call the function with number array datatype as argument
 const arra=[1,2,3,4,5,6,7,8,9]
 console.log(`average of array is ${(averageofarray(arra))}`)
