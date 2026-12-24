@@ -1,3 +1,5 @@
+// Average Of Numbers In Array
+
 // create of function and it as averageofarray and pass parameter as number array and return type as number
 function averageofarray(arra:number[]):number
 {
