@@ -1,7 +1,7 @@
-// Getting character count in a string
+// Getting Character Count In A String
 
 // Create a function getcharcount which takes string as parameter 
-// Mention key value pair as the outstup structure
+// Mention key value pair as the return structure
 function geteachcharcount(str:string):{[key:string]:number}
 {
 // create a empty object frequency it will store the each character as string
@@ -12,7 +12,6 @@ function geteachcharcount(str:string):{[key:string]:number}
 // This will allows us to inspect each and every charcter in the string one by one
     for(let char of str.toLowerCase())
     {
-
 // Extract each character using str[i] and store it in char variable
         // var char=str[i].toLowerCase()  // .toLowerCase() - for case convertion (optional)
         if (char!==' '){
@@ -21,21 +20,17 @@ function geteachcharcount(str:string):{[key:string]:number}
             {
                 frequency[char]++
             }
-
-    // if is not exist means we add character to object and initialize its count to one
+// if is not exist means we add character to object and initialize its count to one
             else
             {
                 frequency[char]=1
             }
         }
     }
-
 // return object
     return frequency
 }
 
-// create a string and assign value
+// create a string and assign value // Call the function by providing the required arguments.
 const mystring="Guna  g  "
-
-// Call the function by providing the required arguments.
 console.log(geteachcharcount(mystring))
