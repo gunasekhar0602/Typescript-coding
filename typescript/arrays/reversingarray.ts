@@ -1,4 +1,6 @@
-// create a function reversingarray with array datatype as parameter and return type as array
+// Reversing The Array
+
+// create a function reversingarray with array datatype as parameter and return type as numberarray
 function reversingarray(arr1:number[]):number[]
 {
     // write a if condition, array length is equal to 1, then return array
@@ -16,9 +18,10 @@ function reversingarray(arr1:number[]):number[]
         left++
         right--
     }
+// return array
     return arr1
 }
 
-// call the function with array as argument
+// create a array and call the function with number array datatype as the argument
 var arr1=[1,2,3,4,5,6]
 console.log(reversingarray(arr1))
