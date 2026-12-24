@@ -26,6 +26,6 @@ function removesmallestnumber(arr1:number[]):number[]
 
 }
 
-/ create a array and call the function with number array datatype as the argument
+// create a array and call the function with number array datatype as the argument
 const numberss=[1,2,3,4,-5]
 console.log(removesmallestnumber(numberss))
