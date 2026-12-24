@@ -1,31 +1,27 @@
-// create a function and assign parameter datatype as number array and return type as number
-function largestnumber(num:number[]):number
+// Largest Number In The Array
+
+// create a function and assign parameter datatype as number array and return type as number and undefined
+function maxvalueinarray(arr:number[]):number|undefined
 {
-
-// create a variable and name it as maxvalue and assign value as 0
-    var maxvalue=0
-
-// create a for loop with initializer i=0
-// condition should be until i less than lenght of the arr
-// i value should increment by 1 until i length of the array
-    for(let i=0; i<num.length;i++)
+// if length of array is 0, return undefined
+    if(arr.length===0)
     {
-
-// write a if condition
-// if number in the array is greater than maxvalue
-        if(num[i]>maxvalue)
+        return undefined
+    }
+// create a variable called maxvalue and assign value as arr[0] - first element
+    let maxvalue=arr[0]
+// create for of loop and verify each num in the array with maxvalue. 
+    for(let num of arr)
+    {
+// If num is greater than maxvalue. then assign num value as maxvalue. retrun maxvalue
+        if(num>maxvalue)
         {
-
-            // the maxvalue=number
-            maxvalue=num[i]
+            maxvalue=num;
         }
     }
-
-// retrun the maxvalue
     return maxvalue
 }
 
-// create a array
-const num=[1,2,3,4,5,4,3,2,4,66,4,3,634,3,23,333,44,4,4]
-
-console.log(`largest number in the array is ${largestnumber(num)}`)
+// create a array and call the function with number array datatype as the argument
+let arr:number[]=[7,8,6,9,7,6,5]
+console.log(maxvalueinarray(arr))
