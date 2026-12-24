@@ -1,3 +1,5 @@
+// First Non Repeat Character
+
 // create a function called firstnonrepeat and parameter datatype as string and return type as string OR null
 function firstnonrepeat(str:string):string|null
 {
