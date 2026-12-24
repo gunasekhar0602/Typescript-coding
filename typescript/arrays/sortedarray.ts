@@ -1,4 +1,6 @@
-// create a function called sortedarray with numberarray datatype as parameter
+// Sorting Array
+
+// create a function called sortedarray with numberarray datatype as parameter and return type as number array
 function sortedArray(arr: number[]): number[]
 {
 // create two for loops for comparing the values with each other
@@ -17,6 +19,6 @@ function sortedArray(arr: number[]): number[]
     return arr;
 }
 
-// call the function with the array datatype as argument
+// create a array and call the function with number array datatype as the argument
 const arr = [9, 3, 5, 2];
 console.log(sortedArray(arr));
